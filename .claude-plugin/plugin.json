@@ -1,0 +1,11 @@
+{
+  "name": "security-skills-steroid",
+  "version": "1.0.0",
+  "description": "Find the holes before attackers do: ten defensive skills for audits, secrets, dependencies and incident readiness.",
+  "author": {
+    "name": "M1000coder"
+  },
+  "skills": "./skills/",
+  "agents": "./.claude/agents/",
+  "commands": "./.claude/commands/"
+}
